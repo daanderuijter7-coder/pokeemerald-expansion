@@ -465,6 +465,7 @@ static inline bool32 IsMoveSheerForceBoosted(enum Move move)
         case MOVE_ICE_BEAM:
         case MOVE_ICE_FANG:
         case MOVE_ICE_PUNCH:
+        case MOVE_ICE_SCREAM: // Custom move
         case MOVE_ICICLE_CRASH:
         case MOVE_ICY_WIND:
         case MOVE_IRON_HEAD:
