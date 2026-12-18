@@ -903,6 +903,14 @@ static const u16 sMedichamFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_MEDITITE
 
+#if P_FAMILY_WHISMUR
+static const u16 sExploudFormSpeciesIdTable[] = {
+    SPECIES_EXPLOUD,
+    SPECIES_EXPLOUD_RATVIAN,
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_WHISMUR
+
 #if P_FAMILY_ELECTRIKE
 static const u16 sManectricFormSpeciesIdTable[] = {
     SPECIES_MANECTRIC,

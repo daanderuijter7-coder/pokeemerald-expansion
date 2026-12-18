@@ -22702,6 +22702,38 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_MalignantChain,
     },
 
+    // Custom move: signature move of Ratvian Exploud.
+    [MOVE_ICE_SCREAM] =
+    {
+        .name = COMPOUND_STRING("Ice Scream"),
+        .description = COMPOUND_STRING(
+            "A freezing roar that hits\n"
+        #if B_USE_FROSTBITE
+            "both foes. May frostbite."),
+        #else
+            "both foes. May freeze."),
+        #endif
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_ICE,
+        .accuracy = 100,
+        .pp = 5,
+        .target = TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .soundMove = TRUE,
+        .ignoresSubstitute = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_FREEZE_OR_FROSTBITE,
+            .chance = 10,
+        }),
+        .contestEffect = CONTEST_EFFECT_BADLY_STARTLE_PREV_MONS,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {0},
+        .battleAnimScript = gBattleAnimMove_Blizzard,
+    },
+
     // Z-Moves
     [MOVE_BREAKNECK_BLITZ] =
     {
