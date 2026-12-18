@@ -4162,10 +4162,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 15,
         .weight = 840,
         .description = COMPOUND_STRING(
-            "In de eindeloze winters van Ratvian bevroor\n"
-            "de adem van Exploud zodra die zijn mond\n"
-            "verliet. Eén brul blaast nu een storm van\n"
-            "ijskristallen door een hele straat."),
+            "In de eindeloze winters van Ratvian\n"
+            "bevroor de adem van Exploud zodra die zijn\n"
+            "mond verliet. Eén brul blaast nu een storm\n"
+            "van ijskristallen door een hele straat."),
         .pokemonScale = 284,
         .pokemonOffset = 1,
         .trainerScale = 256,
