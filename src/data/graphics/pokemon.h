@@ -11155,6 +11155,12 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
     const u16 gShinyOverworldPalette_Exploud[] = INCGFX_U16("graphics/pokemon/exploud/overworld_shiny.pal", ".gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+    // Ratvian Exploud (custom regional form). Icon, footprint and overworld sprite reuse Exploud's for now.
+    const u32 gMonFrontPic_ExploudRatvian[] = INCGFX_U32("graphics/pokemon/exploud/ratvian/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_ExploudRatvian[] = INCGFX_U16("graphics/pokemon/exploud/ratvian/normal.pal", ".gbapal");
+    const u32 gMonBackPic_ExploudRatvian[] = INCGFX_U32("graphics/pokemon/exploud/ratvian/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_ExploudRatvian[] = INCGFX_U16("graphics/pokemon/exploud/ratvian/shiny.pal", ".gbapal");
 #endif //P_FAMILY_WHISMUR
 
 #if P_FAMILY_MAKUHITA

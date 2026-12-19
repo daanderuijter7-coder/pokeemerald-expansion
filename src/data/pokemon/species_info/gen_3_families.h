@@ -4055,7 +4055,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
         .levelUpLearnset = sLoudredLevelUpLearnset,
         .teachableLearnset = sLoudredTeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_EXPLOUD}),
+        // In Ratvian, Loudred always evolves into Ratvian Exploud.
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_EXPLOUD_RATVIAN}),
     },
 
     [SPECIES_EXPLOUD] =
@@ -4131,6 +4132,76 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
         .levelUpLearnset = sExploudLevelUpLearnset,
         .teachableLearnset = sExploudTeachableLearnset,
+        .formSpeciesIdTable = sExploudFormSpeciesIdTable,
+    },
+
+    // Custom regional form: Ratvian Exploud (Ice type).
+    [SPECIES_EXPLOUD_RATVIAN] =
+    {
+        .baseHP        = 104,
+        .baseAttack    = 91,
+        .baseDefense   = 83,
+        .baseSpeed     = 40,
+        .baseSpAttack  = 130,
+        .baseSpDefense = 93,
+        .types = MON_TYPES(TYPE_ICE),
+        .catchRate = 45,
+        .expYield = 245,
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SCRAPPY, ABILITY_NONE, ABILITY_REFRIGERATE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Exploud"),
+        .cryId = CRY_EXPLOUD,
+        .natDexNum = NATIONAL_DEX_EXPLOUD,
+        .categoryName = _("Frost Roar"),
+        .height = 15,
+        .weight = 840,
+        .description = COMPOUND_STRING(
+            "In de eindeloze winters van Ratvian\n"
+            "bevroor de adem van Exploud zodra die zijn\n"
+            "mond verliet. Eén brul blaast nu een storm\n"
+            "van ijskristallen door een hele straat."),
+        .pokemonScale = 284,
+        .pokemonOffset = 1,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_ExploudRatvian,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 9),
+            ANIMCMD_FRAME(1, 44),
+            ANIMCMD_FRAME(0, 9),
+        ),
+        .frontAnimId = ANIM_V_SHAKE_TWICE,
+        .backPic = gMonBackPic_ExploudRatvian,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_ExploudRatvian,
+        .shinyPalette = gMonShinyPalette_ExploudRatvian,
+        .iconSprite = gMonIcon_Exploud,
+        .iconPalIndex = 2,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 12, SHADOW_SIZE_L)
+        FOOTPRINT(Exploud)
+        OVERWORLD(
+            sPicTable_Exploud,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Exploud,
+            gShinyOverworldPalette_Exploud
+        )
+        .levelUpLearnset = sExploudRatvianLevelUpLearnset,
+        .teachableLearnset = sExploudRatvianTeachableLearnset,
+        .formSpeciesIdTable = sExploudFormSpeciesIdTable,
     },
 #endif //P_FAMILY_WHISMUR
 
